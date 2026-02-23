@@ -52,7 +52,7 @@ class TeamMember {
                 "ana.garcia@devteam.com",
                 "Desarrolladora frontend con 4 años de experiencia en React, Vue.js y Angular. Apasionada por crear interfaces de usuario intuitivas y accesibles.",
                 ["JavaScript", "React", "Vue.js", "CSS3", "HTML5", "TypeScript"],
-                "assets/images/ana.jpg",
+                "assets/images/team/ana.jpg",
                 { github: "https://github.com/anagarcia", linkedin: "https://linkedin.com/in/anagarcia" }
             ),
             new TeamMember(
@@ -62,7 +62,7 @@ class TeamMember {
                 "carlos.rodriguez@devteam.com",
                 "Especialista en desarrollo backend con experiencia en Node.js, Python y bases de datos. Enfocado en arquitecturas escalables y seguras.",
                 ["Node.js", "Python", "MongoDB", "PostgreSQL", "Docker", "AWS"],
-                "assets/images/carlos.jpg",
+                "assets/images/team/carlos.jpg",
                 { github: "https://github.com/carlosrod", linkedin: "https://linkedin.com/in/carlosrod" }
             ),
             new TeamMember(
@@ -72,7 +72,7 @@ class TeamMember {
                 "maria.lopez@devteam.com",
                 "Desarrolladora full stack con amplia experiencia en tecnologías web modernas. Líder técnica del equipo con enfoque en mejores prácticas.",
                 ["JavaScript", "Python", "React", "Django", "PostgreSQL", "Git"],
-                "assets/images/maria.jpg",
+                "assets/images/team/maria.jpg",
                 { github: "https://github.com/marialopez", linkedin: "https://linkedin.com/in/marialopez" }
             ),
             new TeamMember(
@@ -82,7 +82,7 @@ class TeamMember {
                 "david.martinez@devteam.com",
                 "Ingeniero DevOps especializado en automatización, CI/CD y infraestructura cloud. Experto en contenedores y orquestación.",
                 ["Docker", "Kubernetes", "AWS", "Jenkins", "Terraform", "Linux"],
-                "assets/images/david.jpg",
+                "assets/images/team/david.jpg",
                 { github: "https://github.com/davidmartinez", linkedin: "https://linkedin.com/in/davidmartinez" }
             )
         ];
